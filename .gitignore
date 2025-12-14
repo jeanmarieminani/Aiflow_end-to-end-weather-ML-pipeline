@@ -1,0 +1,18 @@
+# Airflow
+logs/
+__pycache__/
+*.pyc
+
+# Data
+data/weather/raw/
+data/weather/processed/
+data/weather/models/
+
+# Env
+.env
+.env.*
+airflow_weather_env/
+
+# OS
+.DS_Store
+
